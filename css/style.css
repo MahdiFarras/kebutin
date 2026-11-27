@@ -91,6 +91,25 @@ button {
   background: transparent;
   padding: 0;
   text-align: left;
+  flex-shrink: 0;
+}
+
+.brand-logo-img {
+  height: 44px;
+  width: auto;
+  max-width: 170px;
+  display: block;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+.footer-logo-img {
+  height: 36px;
+  width: auto;
+  display: block;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+  margin-bottom: 4px;
 }
 
 .brand-mark {
