@@ -1,5 +1,5 @@
 (function () {
-  const STORAGE_KEY = "kebutin_state_v1";
+  const STORAGE_KEY = "kebutin_state_v2";
 
   function deepClone(obj) {
     return JSON.parse(JSON.stringify(obj));
@@ -57,7 +57,20 @@
       if (!raw) return createInitialState();
       const parsed = JSON.parse(raw);
       const base = createInitialState();
-      return Object.assign(base, parsed);
+      const merged = Object.assign(base, parsed);
+      const seedMap = {};
+      window.KebutinData.PRODUCTS.forEach(function (sp) {
+        seedMap[sp.id] = sp;
+      });
+      merged.products.forEach(function (p) {
+        const sp = seedMap[p.id];
+        if (sp) {
+          if (sp.image) p.image = sp.image;
+          if (sp.imgFit) p.imgFit = sp.imgFit;
+          if (sp.bundleImages) p.bundleImages = sp.bundleImages;
+        }
+      });
+      return merged;
     } catch (err) {
       return createInitialState();
     }

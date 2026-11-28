@@ -74,8 +74,8 @@
       : '<div class="section-subtitle">Belum ada ulasan tertulis. Jadilah pembeli pertama yang mengulas!</div>';
 
     const html =
-      '<div style="background:var(--surface-muted);border-radius:14px;padding:16px;text-align:center;margin-bottom:14px">' +
-        '<div style="max-width:200px;margin:0 auto">' + D.renderProductSvg(p.svgType) + "</div>" +
+      '<div class="modal-media-box">' +
+        D.renderProductMedia(p) +
       "</div>" +
       '<div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px">' +
         (p.isBundle ? '<span class="pill pill-soft">Paket Hemat</span>' : "") +

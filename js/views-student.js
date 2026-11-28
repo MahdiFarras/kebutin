@@ -17,7 +17,7 @@
     return (
       '<article class="product-card">' +
         '<div class="product-thumb" data-action="open-product" data-id="' + esc(product.id) + '">' +
-          D.renderProductSvg(product.svgType) +
+          D.renderProductMedia(product) +
           (product.isBundle ? '<span class="bundle-pill">Paket Hemat</span>' : "") +
           (product.isService ? '<span class="service-pill">Jasa Lokal</span>' : "") +
           '<span class="stock-pill">' + (outOfStock ? "Stok Habis" : "Stok " + product.stock) + "</span>" +
@@ -360,7 +360,7 @@
       const seller = Store.getSeller(entry.product.sellerId);
       return (
         '<div class="card" style="display:flex;gap:12px;align-items:center">' +
-          '<div style="width:74px;height:62px;flex-shrink:0">' + D.renderProductSvg(entry.product.svgType) + "</div>" +
+          '<div class="cart-thumb">' + D.renderProductMedia(entry.product) + "</div>" +
           '<div style="flex:1;min-width:0">' +
             '<div style="font-weight:800;font-size:0.92rem">' + esc(entry.product.title) + "</div>" +
             '<div class="section-subtitle">' + esc(seller ? seller.name : "") + " · " + Store.formatRupiah(entry.product.price) + "</div>" +
@@ -496,7 +496,16 @@
           stepperHtml +
           '<div style="background:var(--surface-muted);padding:10px 12px;border-radius:10px">' +
             o.items.map(function (it) {
-              return '<div style="display:flex;justify-content:space-between;font-size:0.86rem"><span>' + esc(it.title) + " × " + it.qty + "</span><strong>" + Store.formatRupiah(it.price * it.qty) + "</strong></div>";
+              const prod = Store.getProduct(it.productId);
+              return (
+                '<div style="display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:0.86rem;margin-bottom:6px">' +
+                  '<div style="display:flex;align-items:center;gap:10px;min-width:0">' +
+                    (prod ? '<div class="order-thumb">' + window.KebutinData.renderProductMedia(prod) + "</div>" : "") +
+                    "<span>" + esc(it.title) + " × " + it.qty + "</span>" +
+                  "</div>" +
+                  "<strong>" + Store.formatRupiah(it.price * it.qty) + "</strong>" +
+                "</div>"
+              );
             }).join("") +
             '<div class="divider" style="margin:8px 0"></div>' +
             '<div style="display:flex;justify-content:space-between;font-size:0.84rem"><span>' + (o.deliveryMethod === "pickup" ? "🏪 Pickup: " : "🛵 Delivery: ") + esc(o.deliveryLocation) + "</span><strong>Total: " + Store.formatRupiah(o.total) + "</strong></div>" +

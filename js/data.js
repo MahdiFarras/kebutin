@@ -190,6 +190,7 @@
       isBundle: false,
       isService: false,
       svgType: "hanger",
+      image: "img/prd-1.jpg",
       desc: "Set 10 gantungan baju anti-slip warna pastel, kuat menahan jas almamater dan kemeja.",
       usage: "Wajib punya untuk penghuni Asrama ITS agar lemari tetap rapi dan baju tidak mudah jatuh."
     },
@@ -206,6 +207,7 @@
       isBundle: false,
       isService: false,
       svgType: "basket",
+      image: "img/prd-2.jpg",
       desc: "Keranjang baju kotor lipat bahan jaring breathable, ringan dibawa ke area laundry asrama.",
       usage: "Memudahkan penyimpanan pakaian kotor di kamar asrama/kos tanpa memakan banyak ruang."
     },
@@ -222,6 +224,7 @@
       isBundle: false,
       isService: false,
       svgType: "bucket",
+      image: "img/prd-3.jpg",
       desc: "Ember 18 liter tebal lengkap dengan gayung serasi warna mint pastel.",
       usage: "Praktis untuk keperluan mandi, merendam pakaian, atau bersih-bersih kamar asrama."
     },
@@ -238,6 +241,7 @@
       isBundle: false,
       isService: false,
       svgType: "organizer",
+      image: "img/prd-4.jpg",
       desc: "Kotak penyimpanan lipat transparan dengan ritsleting untuk menyimpan sepatu, sprei, dan buku.",
       usage: "Memaksimalkan ruang di bawah ranjang kamar Asrama Mahasiswa ITS."
     },
@@ -254,6 +258,7 @@
       isBundle: false,
       isService: false,
       svgType: "notebook",
+      image: "img/prd-5.jpg",
       desc: "Buku catatan B5 grid 120 halaman + 4 highlighter pastel + 2 pulpen gel 0.5mm.",
       usage: "Ideal untuk mencatat materi kalkulus, fisika, dan manajemen bisnis di kelas."
     },
@@ -270,6 +275,7 @@
       isBundle: false,
       isService: false,
       svgType: "shirt",
+      image: "img/prd-6.jpg",
       desc: "Kemeja katun oxfort adem tidak menerawang, potongan rapi standar kegiatan ospek ITS.",
       usage: "Seragam wajib untuk rangkaian orientasi mahasiswa baru, seminar, dan presentasi kuliah."
     },
@@ -286,6 +292,7 @@
       isBundle: false,
       isService: false,
       svgType: "pants",
+      image: "img/prd-7.jpg",
       desc: "Celana bahan semi-wool hitam pekat tidak mudah kusut, tersedia ukuran 28–36.",
       usage: "Pasangan resmi kemeja putih saat PKKMB, orientasi fakultas, dan sidang."
     },
@@ -302,6 +309,7 @@
       isBundle: false,
       isService: false,
       svgType: "shoes",
+      image: "img/prd-8.jpg",
       desc: "Pantofel hitam sol empuk anti-licin, nyaman dipakai jalan keliling area kampus ITS.",
       usage: "Memenuhi standar dresscode kegiatan orientasi kampus dan acara formal himpunan."
     },
@@ -318,6 +326,7 @@
       isBundle: false,
       isService: false,
       svgType: "bag",
+      image: "img/prd-9.jpg",
       desc: "Ransel laptop 15.6 inch water-resistant lengkap dengan tempat botol dan bonus map dokumen.",
       usage: "Muat laptop, buku diktat, dan jas hujan untuk mobilitas harian di kampus Sukolilo."
     },
@@ -334,6 +343,7 @@
       isBundle: false,
       isService: true,
       svgType: "transport",
+      image: "img/prd-10.jpg",
       desc: "Jasa penjemputan dari Stasiun Gubeng / Pasar Turi / Terminal Bungurasih langsung ke Asrama ITS atau kos.",
       usage: "Membantu mahasiswa baru perantau yang membawa koper besar agar aman sampai tujuan."
     },
@@ -350,6 +360,7 @@
       isBundle: false,
       isService: false,
       svgType: "plug",
+      image: "img/prd-11.jpg",
       desc: "Stop kontak saklar individual berstandar SNI, kabel tebal aman untuk laptop dan kipas.",
       usage: "Solusi colokan terbatas di kamar asrama maupun kos mahasiswa."
     },
@@ -366,6 +377,7 @@
       isBundle: false,
       isService: false,
       svgType: "labcoat",
+      image: "img/prd-12.jpg",
       desc: "Jas lab bahan drill tebal dengan 3 saku fungsional, ukuran S hingga XXL.",
       usage: "Wajib digunakan mahasiswa teknik dan sains saat praktikum Kimia, Fisika, atau Biologi."
     },
@@ -382,6 +394,7 @@
       isBundle: false,
       isService: false,
       svgType: "calculator",
+      image: "img/prd-13.jpg",
       desc: "Kalkulator scientific 552 fungsi untuk perhitungan matriks, integral, dan statistika teknik.",
       usage: "Penunjang utama praktikum, kuis, dan ujian mata kuliah eksakta & teknik."
     },
@@ -398,6 +411,7 @@
       isBundle: false,
       isService: true,
       svgType: "print",
+      image: "img/prd-14.jpg",
       desc: "Layanan print hingga 40 halaman HVS 80gr + cover warna + jilid lakban/spiral cepat 1 jam.",
       usage: "Tinggal kirim file via catatan pesanan, siap diambil di titik pickup atau antar ke kos."
     },
@@ -414,6 +428,7 @@
       isBundle: false,
       isService: false,
       svgType: "lanyard",
+      image: "img/prd-15.jpg",
       desc: "Tali lanyard tisu 2cm cetak full color + case mika transparan untuk panitia UKM/himpunan.",
       usage: "Kebutuhan identitas panitia event kampus, seminar nasional, dan kepengurusan himpunan."
     },
@@ -430,6 +445,7 @@
       isBundle: false,
       isService: true,
       svgType: "certificate",
+      image: "img/prd-16.jpg",
       desc: "Cetak 10 sertifikat kertas Linen 230gr + 10 nametag meja acara organisasi mahasiswa.",
       usage: "Mempercepat pengadaan logistik divisi acara dan kesekretariatan panitia ITS."
     },
@@ -446,6 +462,7 @@
       isBundle: false,
       isService: false,
       svgType: "food",
+      image: "img/ayam-geprek.jpg",
       desc: "Porsi kenyang mahasiswa: nasi hangat, ayam krispi fillet, sambal matah segar, dan es teh manis.",
       usage: "Makan siang cepat dan hemat di sela jadwal kuliah padat atau lembur tugas."
     },
@@ -462,6 +479,7 @@
       isBundle: false,
       isService: false,
       svgType: "snackbox",
+      image: "img/prd-18.jpg",
       desc: "Kotak konsumsi rapat berisi risol mayo, lemper ayam, brownies, dan air mineral gelas.",
       usage: "Siap antar tepat waktu ke sekretariat himpunan atau ruang rapat gedung jurusan ITS."
     },
@@ -478,6 +496,7 @@
       isBundle: false,
       isService: true,
       svgType: "laundry",
+      image: "img/laundry-kiloan.jpg",
       desc: "Cuci, kering, setrika rapi dan wangi tahan lama (3 kg). Antar jemput gratis ke Asrama ITS.",
       usage: "Solusi rutin mingguan untuk mahasiswa asrama dan kos yang sibuk kuliah & praktikum."
     },
@@ -494,6 +513,7 @@
       isBundle: false,
       isService: true,
       svgType: "house",
+      image: "img/prd-20.jpg",
       desc: "Pendampingan cek 4 titik kos area Keputih/Gebang/Mulyosari lengkap dengan video & cek fasilitas.",
       usage: "Cocok untuk mahasiswa rantau yang belum sempat survei langsung sebelum pindah ke Surabaya."
     },
@@ -510,6 +530,7 @@
       isBundle: false,
       isService: false,
       svgType: "tumbler",
+      image: "img/prd-21.jpg",
       desc: "Botol minum 650ml BPA-free + kotak makan sekat + sendok garpu stainless dengan pouch.",
       usage: "Hemat pengeluaran harian dengan membawa bekal dan isi ulang air minum di kampus."
     },
@@ -527,6 +548,7 @@
       isBundle: true,
       isService: false,
       svgType: "bundle-asrama",
+      bundleImages: ["img/prd-1.jpg", "img/prd-2.jpg", "img/prd-3.jpg", "img/prd-11.jpg"],
       bundleItems: [
         "Hanger Anti-Slip 10 pcs",
         "Keranjang Laundry Lipat",
@@ -550,6 +572,7 @@
       isBundle: true,
       isService: false,
       svgType: "bundle-kuliah",
+      bundleImages: ["img/prd-9.jpg", "img/prd-5.jpg", "img/prd-13.jpg", "img/prd-14.jpg"],
       bundleItems: [
         "Tas Kuliah Anti-Air 15.6 inch",
         "Notebook B5 Grid 120 Hal (2 pcs)",
@@ -572,6 +595,7 @@
       isBundle: true,
       isService: false,
       svgType: "bundle-kos",
+      bundleImages: ["img/prd-4.jpg", "img/prd-21.jpg", "img/prd-11.jpg", "img/prd-2.jpg"],
       bundleItems: [
         "Organizer Bawah Tempat Tidur",
         "Set Alat Makan & Tumbler Anti-Tumpah",
@@ -594,11 +618,13 @@
       isBundle: true,
       isService: false,
       svgType: "bundle-maba",
+      image: "img/paket-maba.jpg",
+      imgFit: "contain",
       bundleItems: [
         "Kemeja Putih Formal Lengan Panjang",
-        "Celana Kain Hitam Regular",
+        "Celana Kain Hitam Regular / Rok Wiru",
         "Sepatu Pantofel Hitam",
-        "Dasi Hitam + Ikat Pinggang + Buku Catatan Saku"
+        "Dasi Hitam + Ikat Pinggang + Kaos Kaki"
       ],
       desc: "Satu paket lengkap pakaian wajib kegiatan orientasi mahasiswa baru ITS hemat Rp66.000.",
       usage: "Memastikan pakaian orientasi kampus, fakultas, dan departemen terpenuhi dalam satu pesanan."
@@ -879,6 +905,25 @@
     );
   }
 
+  function renderProductMedia(product) {
+    if (!product) return "";
+    const alt = String(product.title || "Produk KEBUTIN").replace(/"/g, "&quot;");
+    if (product.bundleImages && product.bundleImages.length >= 4) {
+      return (
+        '<div class="bundle-collage">' +
+          product.bundleImages.slice(0, 4).map(function (src) {
+            return '<img src="' + src + '" alt="' + alt + '" loading="lazy" />';
+          }).join("") +
+        "</div>"
+      );
+    }
+    if (product.image) {
+      const fitClass = product.imgFit === "contain" ? " product-photo-contain" : "";
+      return '<img src="' + product.image + '" alt="' + alt + '" class="product-photo' + fitClass + '" loading="lazy" />';
+    }
+    return renderProductSvg(product.svgType);
+  }
+
   window.KebutinData = {
     CATEGORIES: CATEGORIES,
     SELLERS: SELLERS,
@@ -890,6 +935,7 @@
     INITIAL_ORDERS: INITIAL_ORDERS,
     INITIAL_COMPLAINTS: INITIAL_COMPLAINTS,
     INITIAL_USER: INITIAL_USER,
-    renderProductSvg: renderProductSvg
+    renderProductSvg: renderProductSvg,
+    renderProductMedia: renderProductMedia
   };
 })();
